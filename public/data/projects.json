@@ -1,235 +1,598 @@
 [
   {
-    "id": "szkola-grajewo",
+    "id": "rada-gminy-nowy-dwor",
     "category": "public",
     "title": {
-      "pl": "Szkoła Podstawowa nr 1 im. KI Gałczyńskiego w Grajewie",
-      "en": "Primary School No. 1 named after K. I. Gałczyński in Grajewo",
-      "de": "Grundschule Nr. 1 „K. I. Gałczyński“ in Grajewo",
-      "fr": "École primaire n° 1 K. I. Gałczyński à Grajewo"
+      "pl": "Rada Gminy w Nowym Dworze",
+      "en": "Municipal Council in Nowy Dwór",
+      "de": "Gemeinderat in Nowy Dwór",
+      "fr": "Conseil municipal de Nowy Dwór"
     },
     "location": {
-      "pl": "Grajewo, woj. podlaskie",
-      "en": "Grajewo, Podlasie, Poland",
-      "de": "Grajewo, Podlachien, Polen",
-      "fr": "Grajewo, Podlachie, Pologne"
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
     },
     "summary": {
-      "pl": "Balustrady, ścianki i poręcze wewnętrzne w budynku szkoły.",
-      "en": "Interior railings, partitions and handrails in a school building.",
-      "de": "Innengeländer, Trennwände und Handläufe in einem Schulgebäude.",
-      "fr": "Garde-corps, cloisons et mains courantes intérieurs dans un bâtiment scolaire."
+      "pl": "Balustrady zewnętrzne przy schodach wejściowych budynku urzędu.",
+      "en": "Exterior railings at the entrance stairs of the council building.",
+      "de": "Außengeländer an der Eingangstreppe des Amtsgebäudes.",
+      "fr": "Garde-corps extérieurs à l’escalier d’entrée du bâtiment."
     },
     "description": {
-      "pl": "Kompleksowa realizacja dla szkoły: balustrady na schodach, ścianka z poręczą oraz barierki w ciągach komunikacyjnych. Wszystkie elementy wykonane ze stali nierdzewnej, odporne na intensywne użytkowanie.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
-      "en": "A complete project for a school: staircase railings, a partition with a handrail and barriers along corridors. All elements are made of stainless steel and withstand heavy use.\n\nScope of work: measurement, design, fabrication and installation.",
-      "de": "Ein Komplettprojekt für eine Schule: Treppengeländer, eine Trennwand mit Handlauf und Absperrungen in den Fluren. Alle Elemente sind aus Edelstahl gefertigt und halten intensiver Nutzung stand.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
-      "fr": "Un projet complet pour une école : garde-corps d’escalier, cloison avec main courante et barrières dans les couloirs. Tous les éléments sont en acier inoxydable et résistent à un usage intensif.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+      "pl": "Balustrady i poręcze ze stali nierdzewnej przy schodach wejściowych budynku Rady Gminy. Konstrukcja wytrzymała i odporna na warunki atmosferyczne, a jednocześnie estetyczna i dopasowana do elewacji.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "Stainless steel railings and handrails at the entrance stairs of the municipal council building. A durable, weather-resistant structure that is also neat and matched to the façade.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Edelstahlgeländer und Handläufe an der Eingangstreppe des Gemeinderatsgebäudes. Eine robuste, witterungsbeständige Konstruktion, die zugleich ansprechend und auf die Fassade abgestimmt ist.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Garde-corps et mains courantes en acier inoxydable à l’escalier d’entrée du bâtiment du conseil municipal. Une structure robuste, résistante aux intempéries, esthétique et adaptée à la façade.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
     },
     "images": [
-      "images/balustrady-wewnetrzne/barierki-szkola.png",
-      "images/balustrady-wewnetrzne/scianka-porecze-szkola.png",
-      "images/balustrady-wewnetrzne/balustrada-plaskowniki-3.png",
-      "images/balustrady-wewnetrzne/balustrada-plaskowniki-2.png"
+      "images/realizacje/rada-gminy-nowy-dwor/1.jpeg",
+      "images/realizacje/rada-gminy-nowy-dwor/2.jpeg"
     ]
   },
   {
-    "id": "urzad-marszalkowski",
-    "category": "public",
-    "title": {
-      "pl": "Urząd Marszałkowski Województwa Podlaskiego",
-      "en": "Marshal’s Office of the Podlaskie Voivodeship",
-      "de": "Marschallamt der Woiwodschaft Podlachien",
-      "fr": "Office du maréchal de la voïvodie de Podlachie"
-    },
-    "location": {
-      "pl": "Białystok, woj. podlaskie",
-      "en": "Białystok, Podlasie, Poland",
-      "de": "Białystok, Podlachien, Polen",
-      "fr": "Białystok, Podlachie, Pologne"
-    },
-    "summary": {
-      "pl": "Podjazd dla osób niepełnosprawnych z balustradami przy wejściu.",
-      "en": "Accessible ramp with railings at the entrance.",
-      "de": "Barrierefreie Rampe mit Geländern am Eingang.",
-      "fr": "Rampe pour personnes à mobilité réduite avec garde-corps à l’entrée."
-    },
-    "description": {
-      "pl": "Podjazd ze stali nierdzewnej wraz z balustradami przy wejściu do budynku urzędu. Konstrukcja spełnia wymagania dostępności i jest odporna na warunki atmosferyczne.",
-      "en": "A stainless steel ramp with railings at the entrance of a public office building. The structure meets accessibility requirements and is weather-resistant.",
-      "de": "Eine Edelstahlrampe mit Geländern am Eingang eines Amtsgebäudes. Die Konstruktion erfüllt die Anforderungen an die Barrierefreiheit und ist witterungsbeständig.",
-      "fr": "Une rampe en acier inoxydable avec garde-corps à l’entrée d’un bâtiment administratif. La structure répond aux exigences d’accessibilité et résiste aux intempéries."
-    },
-    "images": [
-      "images/daszki/daszek-ze-stali-nierdzewnej.png",
-      "images/podjazdy/podjazd-nierdzewka.png",
-      "images/podjazdy/podjazd-nierdzewka-2.png",
-      "images/podjazdy/podjazd-nierdzewka-3.png"
-    ]
-  },
-  {
-    "id": "kosciol-dabrowa-bialostocka",
-    "category": "public",
-    "title": {
-      "pl": "Kościół pw. św. Stanisława Biskupa i Męczennika w Dąbrowie Białostockiej",
-      "en": "Church of St. Stanislaus, Bishop and Martyr, in Dąbrowa Białostocka",
-      "de": "Kirche des hl. Stanislaus, Bischof und Märtyrer, in Dąbrowa Białostocka",
-      "fr": "Église Saint-Stanislas, évêque et martyr, à Dąbrowa Białostocka"
-    },
-    "location": {
-      "pl": "Dąbrowa Białostocka, woj. podlaskie",
-      "en": "Dąbrowa Białostocka, Podlasie, Poland",
-      "de": "Dąbrowa Białostocka, Podlachien, Polen",
-      "fr": "Dąbrowa Białostocka, Podlachie, Pologne"
-    },
-    "summary": {
-      "pl": "Balustrady i poręcze zewnętrzne ze stali nierdzewnej.",
-      "en": "Exterior stainless steel railings and handrails.",
-      "de": "Außengeländer und Handläufe aus Edelstahl.",
-      "fr": "Garde-corps et mains courantes extérieurs en inox."
-    },
-    "description": {
-      "pl": "Balustrady i poręcze zewnętrzne ze stali nierdzewnej wykonane dla kościoła parafialnego. Stal nierdzewna jest odporna na warunki atmosferyczne i nie wymaga konserwacji, a prosta forma konstrukcji dobrze komponuje się z bryłą budynku.",
-      "en": "Exterior stainless steel railings and handrails made for a parish church. Stainless steel resists the weather and needs no maintenance, and the simple form of the structure blends well with the building.",
-      "de": "Außengeländer und Handläufe aus Edelstahl, gefertigt für eine Pfarrkirche. Edelstahl ist witterungsbeständig und wartungsfrei, und die schlichte Form fügt sich gut in das Gebäude ein.",
-      "fr": "Garde-corps et mains courantes extérieurs en acier inoxydable réalisés pour une église paroissiale. L’inox résiste aux intempéries et ne demande aucun entretien, et la forme sobre de la structure s’harmonise avec le bâtiment."
-    },
-    "images": [
-      "images/balustrady-zewnetrzne/balustrada-stal-nierdzewna-21.png",
-      "images/balustrady-zewnetrzne/balustrada-stal-nierdzewna-13.png",
-      "images/balustrady-zewnetrzne/balustrada-stal-nierdzewna-25.png"
-    ]
-  },
-  {
-    "id": "piekarnia-suchowola",
-    "category": "company",
-    "title": {
-      "pl": "Piekarnia ,,Podlaski Kłos\" w Suchowoli",
-      "en": "“Podlaski Kłos” Bakery in Suchowola",
-      "de": "Bäckerei „Podlaski Kłos“ in Suchowola",
-      "fr": "Boulangerie « Podlaski Kłos » à Suchowola"
-    },
-    "location": {
-      "pl": "Suchowola, woj. podlaskie",
-      "en": "Suchowola, Podlasie, Poland",
-      "de": "Suchowola, Podlachien, Polen",
-      "fr": "Suchowola, Podlachie, Pologne"
-    },
-    "summary": {
-      "pl": "Odboje, stelaże i uchwyty dla zakładu produkcji spożywczej.",
-      "en": "Bumpers, frames and hangers for a food production plant.",
-      "de": "Rammschutz, Gestelle und Haken für einen Lebensmittelbetrieb.",
-      "fr": "Butoirs, supports et crochets pour un site de production alimentaire."
-    },
-    "description": {
-      "pl": "Wyroby ze stali nierdzewnej wykonane na potrzeby zakładu spożywczego: odboje, stelaże i uchwyty. Stal nierdzewna jest łatwa w utrzymaniu czystości i spełnia wymagania higieniczne.",
-      "en": "Stainless steel products made for a food production plant: bumpers, frames and hangers. Stainless steel is easy to keep clean and meets hygiene requirements.",
-      "de": "Edelstahlprodukte für einen Lebensmittelbetrieb: Rammschutz, Gestelle und Haken. Edelstahl ist leicht sauber zu halten und erfüllt die Hygieneanforderungen.",
-      "fr": "Produits en acier inoxydable réalisés pour une entreprise agroalimentaire : butoirs, supports et crochets. L’inox est facile à nettoyer et répond aux exigences d’hygiène."
-    },
-    "images": [
-      "images/wyroby-ze-stali-nierdzewnej/odboje.png",
-      "images/wyroby-ze-stali-nierdzewnej/uchwyt-na-wedline.png"
-    ]
-  },
-  {
-    "id": "dom-lozowo",
+    "id": "dom-faliste-balustrady",
     "category": "private",
     "title": {
-      "pl": "Dom jednorodzinny w Łozowie",
-      "en": "Family home in Łozowo",
-      "de": "Einfamilienhaus in Łozowo",
-      "fr": "Maison individuelle à Łozowo"
+      "pl": "Dom jednorodzinny – faliste balustrady wewnętrzne",
+      "en": "Family house – curved interior railings",
+      "de": "Einfamilienhaus – geschwungene Innengeländer",
+      "fr": "Maison individuelle – garde-corps intérieurs ondulés"
     },
     "location": {
-      "pl": "Łozowo, woj. podlaskie",
-      "en": "Łozowo, Podlasie, Poland",
-      "de": "Łozowo, Podlachien, Polen",
-      "fr": "Łozowo, Podlachie, Pologne"
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
     },
     "summary": {
-      "pl": "Balustrada schodowa ze stali nierdzewnej z drewnianymi elementami.",
-      "en": "Stainless steel staircase railing with wooden elements.",
-      "de": "Treppengeländer aus Edelstahl mit Holzelementen.",
-      "fr": "Garde-corps d’escalier en inox avec éléments en bois."
+      "pl": "Wyginana balustrada antresoli ze stali nierdzewnej.",
+      "en": "Curved stainless steel mezzanine railing.",
+      "de": "Geschwungenes Edelstahlgeländer für die Galerie.",
+      "fr": "Garde-corps de mezzanine cintré en acier inoxydable."
     },
     "description": {
-      "pl": "Balustrada schodowa i antresolowa w domu jednorodzinnym. Stal nierdzewna połączona z drewnianą poręczą pasuje do nowoczesnych i klasycznych wnętrz.",
-      "en": "Staircase and mezzanine railings in a family home. Stainless steel combined with a wooden handrail suits both modern and classic interiors.",
-      "de": "Treppen- und Galeriegeländer in einem Einfamilienhaus. Edelstahl in Kombination mit einem Holzhandlauf passt zu modernen und klassischen Interieurs.",
-      "fr": "Garde-corps d’escalier et de mezzanine dans une maison individuelle. L’inox associé à une main courante en bois s’accorde avec les intérieurs modernes comme classiques."
+      "pl": "Płynnie wyginana balustrada na antresoli i przy schodach w domu jednorodzinnym. Poziome pręty z oświetleniem tworzą elegancki, nietypowy element wnętrza.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "A smoothly curved railing on the mezzanine and by the stairs in a family house. Horizontal rods and lighting create an elegant, unusual interior feature.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Ein fließend geschwungenes Geländer auf der Galerie und an der Treppe eines Einfamilienhauses. Waagerechte Stäbe und Beleuchtung bilden ein elegantes, ungewöhnliches Wohnelement.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Un garde-corps aux courbes fluides sur la mezzanine et près de l’escalier d’une maison individuelle. Les barres horizontales et l’éclairage créent un élément d’intérieur élégant et original.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
     },
     "images": [
-      "images/balustrady-wewnetrzne/balustrada-pietro.png",
-      "images/balustrady-wewnetrzne/balustrada-wewnetrzna-schody.png",
-      "images/balustrady-wewnetrzne/balustrada-z-drewnem.png",
-      "images/balustrady-wewnetrzne/balustrada_drewniana_1.png"
+      "images/realizacje/dom-faliste-balustrady/1.png",
+      "images/realizacje/dom-faliste-balustrady/2.png",
+      "images/realizacje/dom-faliste-balustrady/3.jpeg",
+      "images/realizacje/dom-faliste-balustrady/4.jpeg",
+      "images/realizacje/dom-faliste-balustrady/5.jpeg"
     ]
   },
   {
-    "id": "kutna-hora",
-    "category": "abroad",
+    "id": "dom-balkony-drewno",
+    "category": "private",
     "title": {
-      "pl": "Zabezpieczenia do kolejek górskich w parku rozrywki w Kutná Hora (Czechy)",
-      "en": "Roller coaster safety barriers at an amusement park in Kutná Hora (Czech Republic)",
-      "de": "Sicherheitsabsperrungen für Achterbahnen in einem Freizeitpark in Kutná Hora (Tschechien)",
-      "fr": "Dispositifs de sécurité pour montagnes russes dans un parc d’attractions à Kutná Hora (République tchèque)"
+      "pl": "Dom z elewacją drewnianą – balkon i taras",
+      "en": "House with timber cladding – balcony and terrace",
+      "de": "Haus mit Holzfassade – Balkon und Terrasse",
+      "fr": "Maison à bardage bois – balcon et terrasse"
     },
     "location": {
-      "pl": "Kutná Hora, Czechy",
-      "en": "Kutná Hora, Czech Republic",
-      "de": "Kutná Hora, Tschechien",
-      "fr": "Kutná Hora, République tchèque"
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
     },
     "summary": {
-      "pl": "Zabezpieczenia ze stali nierdzewnej dla atrakcji w parku rozrywki.",
-      "en": "Stainless steel safety barriers for an amusement park attraction.",
-      "de": "Sicherheitsabsperrungen aus Edelstahl für eine Attraktion in einem Freizeitpark.",
-      "fr": "Dispositifs de sécurité en inox pour une attraction de parc d’attractions."
+      "pl": "Balustrady balkonu i tarasu ze stali nierdzewnej.",
+      "en": "Stainless steel balcony and terrace railings.",
+      "de": "Edelstahlgeländer für Balkon und Terrasse.",
+      "fr": "Garde-corps de balcon et de terrasse en acier inoxydable."
     },
     "description": {
-      "pl": "Realizacja zagraniczna: zabezpieczenia do kolejek górskich w parku rozrywki w Kutná Hora w Czechach. Elementy ze stali nierdzewnej wykonane z myślą o bezpieczeństwie użytkowników i intensywnej eksploatacji.",
-      "en": "An international project: safety barriers for roller coasters at an amusement park in Kutná Hora, Czech Republic. The stainless steel elements are made with user safety and heavy use in mind.",
-      "de": "Ein Auslandsprojekt: Sicherheitsabsperrungen für Achterbahnen in einem Freizeitpark in Kutná Hora, Tschechien. Die Edelstahlelemente sind auf die Sicherheit der Besucher und intensive Beanspruchung ausgelegt.",
-      "fr": "Une réalisation à l’étranger : dispositifs de sécurité pour les montagnes russes d’un parc d’attractions à Kutná Hora, en République tchèque. Les éléments en inox sont conçus pour la sécurité des visiteurs et un usage intensif."
+      "pl": "Balustrady na balkonie i tarasie nowoczesnego domu z drewnianymi akcentami na elewacji. Lekkie, poziome pręty nie przysłaniają widoku i pasują do bryły budynku.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "Railings on the balcony and terrace of a modern house with timber façade accents. Light horizontal rods do not obstruct the view and suit the building’s form.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Geländer auf Balkon und Terrasse eines modernen Hauses mit Holzakzenten an der Fassade. Die leichten waagerechten Stäbe verdecken nicht die Aussicht und passen zur Gebäudeform.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Garde-corps sur le balcon et la terrasse d’une maison moderne aux accents de bois en façade. Les barres horizontales légères ne gênent pas la vue et s’accordent au volume du bâtiment.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
     },
     "images": [
-      "images/balustrady-zewnetrzne/balustrada-stal-nierdzewna-6.png",
-      "images/balustrady-zewnetrzne/balustrada-stal-nierdzewna-8.png",
-      "images/balustrady-zewnetrzne/balustrada-stal-nierdzewna-5.png"
+      "images/realizacje/dom-balkony-drewno/1.png",
+      "images/realizacje/dom-balkony-drewno/2.png",
+      "images/realizacje/dom-balkony-drewno/3.jpeg",
+      "images/realizacje/dom-balkony-drewno/4.jpeg"
     ]
   },
   {
-    "id": "wylegarnia-krynki",
+    "id": "osiedle-balkony-szklo",
     "category": "company",
     "title": {
-      "pl": "Wylęgarnia Drobiu „Podlaski Pisklak” w Krynkach",
-      "en": "“Podlaski Pisklak” Poultry Hatchery in Krynki",
-      "de": "Geflügelbrüterei „Podlaski Pisklak“ in Krynki",
-      "fr": "Couvoir de volailles « Podlaski Pisklak » à Krynki"
+      "pl": "Budynek wielorodzinny – balkony ze szkłem",
+      "en": "Apartment building – glass balconies",
+      "de": "Mehrfamilienhaus – Glasbalkone",
+      "fr": "Immeuble – balcons en verre"
     },
     "location": {
-      "pl": "Krynki, woj. podlaskie",
-      "en": "Krynki, Podlasie, Poland",
-      "de": "Krynki, Podlachien, Polen",
-      "fr": "Krynki, Podlachie, Pologne"
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
     },
     "summary": {
-      "pl": "Wyroby ze stali nierdzewnej dla wylęgarni drobiu.",
-      "en": "Stainless steel products for a poultry hatchery.",
-      "de": "Edelstahlprodukte für eine Geflügelbrüterei.",
-      "fr": "Produits en inox pour un couvoir de volailles."
+      "pl": "Balustrady balkonowe ze stali nierdzewnej i szkła.",
+      "en": "Stainless steel and glass balcony railings.",
+      "de": "Balkongeländer aus Edelstahl und Glas.",
+      "fr": "Garde-corps de balcon en acier inoxydable et verre."
     },
     "description": {
-      "pl": "Konstrukcje i elementy ze stali nierdzewnej wykonane dla wylęgarni drobiu. Stal nierdzewna jest łatwa w utrzymaniu czystości i spełnia wymagania higieniczne.",
-      "en": "Stainless steel structures and elements made for a poultry hatchery. Stainless steel is easy to keep clean and meets hygiene requirements.",
-      "de": "Edelstahlkonstruktionen und -elemente, gefertigt für eine Geflügelbrüterei. Edelstahl ist leicht sauber zu halten und erfüllt die Hygieneanforderungen.",
-      "fr": "Structures et éléments en acier inoxydable réalisés pour un couvoir de volailles. L’inox est facile à nettoyer et répond aux exigences d’hygiène."
+      "pl": "Balustrady balkonowe ze szkłem na nowym budynku mieszkalnym. Szklane wypełnienie daje bezpieczeństwo i prywatność, a stal nierdzewna – trwałość bez konieczności konserwacji.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "Glass balcony railings on a new residential building. The glass infill provides safety and privacy, while stainless steel offers durability without maintenance.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Glasgeländer an den Balkonen eines neuen Wohngebäudes. Die Glasfüllung bietet Sicherheit und Privatsphäre, Edelstahl Langlebigkeit ohne Wartung.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Garde-corps de balcon en verre sur un nouvel immeuble d’habitation. Le remplissage en verre apporte sécurité et intimité, l’acier inoxydable une durabilité sans entretien.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
     },
     "images": [
-      "images/wyroby-ze-stali-nierdzewnej/stelaz-schody.png",
-      "images/balustrady-wewnetrzne/balustrada-ze-stali-nierdzewnej-wewnetrzna.png",
-      "images/balustrady-wewnetrzne/balustrady-polaczenia.png"
+      "images/realizacje/osiedle-balkony-szklo/1.jpeg",
+      "images/realizacje/osiedle-balkony-szklo/2.jpeg"
+    ]
+  },
+  {
+    "id": "dom-schody-zewnetrzne-nocne",
+    "category": "private",
+    "title": {
+      "pl": "Dom jednorodzinny – schody zewnętrzne z balkonem",
+      "en": "Family house – exterior stairs with balcony",
+      "de": "Einfamilienhaus – Außentreppe mit Balkon",
+      "fr": "Maison individuelle – escalier extérieur avec balcon"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Stalowe schody zewnętrzne z balustradą na piętro.",
+      "en": "Exterior steel stairs with a railing leading to the upper floor.",
+      "de": "Stahl-Außentreppe mit Geländer zum Obergeschoss.",
+      "fr": "Escalier extérieur en acier avec garde-corps vers l’étage."
+    },
+    "description": {
+      "pl": "Zewnętrzne schody prowadzące na piętro domu wraz z balustradą balkonową. Konstrukcja wykonana i zamontowana na miejscu, z dopasowaniem do istniejącego budynku.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "Exterior stairs leading to the upper floor of a house, together with a balcony railing. Fabricated and installed on site, fitted to the existing building.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Außentreppe zum Obergeschoss eines Hauses samt Balkongeländer. Vor Ort gefertigt und montiert, passend zum Bestandsgebäude.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Escalier extérieur menant à l’étage d’une maison, avec garde-corps de balcon. Fabriqué et posé sur place, adapté au bâtiment existant.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/dom-schody-zewnetrzne-nocne/1.jpeg",
+      "images/realizacje/dom-schody-zewnetrzne-nocne/2.jpeg"
+    ]
+  },
+  {
+    "id": "dom-schody-wejscie",
+    "category": "private",
+    "title": {
+      "pl": "Dom jednorodzinny – balustrady przy schodach wejściowych",
+      "en": "Family house – entrance stair railings",
+      "de": "Einfamilienhaus – Geländer an der Eingangstreppe",
+      "fr": "Maison individuelle – garde-corps d’escalier d’entrée"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Balustrada i poręcz przy schodach do wejścia.",
+      "en": "Railing and handrail at the entrance stairs.",
+      "de": "Geländer und Handlauf an der Eingangstreppe.",
+      "fr": "Garde-corps et main courante à l’escalier d’entrée."
+    },
+    "description": {
+      "pl": "Balustrada z poręczą przy schodach wejściowych do domu. Zapewnia wygodę i bezpieczeństwo użytkowania przez cały rok, także w trudnych warunkach pogodowych.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "A railing with a handrail along the stairs to a house entrance. It provides comfort and safety all year round, even in harsh weather.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Geländer mit Handlauf an der Eingangstreppe eines Hauses. Es sorgt ganzjährig für Komfort und Sicherheit, auch bei schwierigem Wetter.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Garde-corps avec main courante le long de l’escalier d’entrée d’une maison. Il garantit confort et sécurité toute l’année, même par mauvais temps.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/dom-schody-wejscie/1.jpeg",
+      "images/realizacje/dom-schody-wejscie/2.jpeg"
+    ]
+  },
+  {
+    "id": "dom-taras-zima",
+    "category": "private",
+    "title": {
+      "pl": "Taras przy domu – balustrada ze stali nierdzewnej",
+      "en": "House terrace – stainless steel railing",
+      "de": "Terrasse am Haus – Edelstahlgeländer",
+      "fr": "Terrasse de maison – garde-corps en acier inoxydable"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Balustrada tarasu i schodów odporna na zimę.",
+      "en": "Winter-proof terrace and stair railing.",
+      "de": "Winterfestes Geländer für Terrasse und Treppe.",
+      "fr": "Garde-corps de terrasse et d’escalier résistant à l’hiver."
+    },
+    "description": {
+      "pl": "Balustrada tarasu i schodów wejściowych, która sprawdza się także zimą – stal nierdzewna nie koroduje i nie wymaga malowania.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "A terrace and entrance stair railing that performs well in winter too – stainless steel does not corrode and needs no painting.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Geländer für Terrasse und Eingangstreppe, das sich auch im Winter bewährt – Edelstahl korrodiert nicht und braucht keinen Anstrich.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Garde-corps de terrasse et d’escalier d’entrée qui tient aussi l’hiver – l’acier inoxydable ne se corrode pas et n’exige aucune peinture.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/dom-taras-zima/1.jpeg",
+      "images/realizacje/dom-taras-zima/2.jpeg"
+    ]
+  },
+  {
+    "id": "dom-balkony-francuskie",
+    "category": "private",
+    "title": {
+      "pl": "Dom jednorodzinny – balkony francuskie",
+      "en": "Family house – French balconies",
+      "de": "Einfamilienhaus – französische Balkone",
+      "fr": "Maison individuelle – balcons à la française"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Balustrady przy oknach balkonowych na piętrze.",
+      "en": "Railings at upper-floor balcony windows.",
+      "de": "Geländer an den bodentiefen Fenstern im Obergeschoss.",
+      "fr": "Garde-corps devant les fenêtres de l’étage."
+    },
+    "description": {
+      "pl": "Lekkie balustrady typu francuskiego przy dużych oknach na piętrze domu. Poziome pręty ze stali nierdzewnej zabezpieczają otwory okienne bez zasłaniania światła.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "Light French-style railings at large upper-floor windows. Horizontal stainless steel rods secure the window openings without blocking light.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Leichte Geländer im französischen Stil an großen Fenstern im Obergeschoss. Waagerechte Edelstahlstäbe sichern die Fensteröffnungen, ohne Licht zu nehmen.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Garde-corps légers à la française devant de grandes fenêtres à l’étage. Des barres horizontales en acier inoxydable sécurisent les ouvertures sans masquer la lumière.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/dom-balkony-francuskie/1.jpeg",
+      "images/realizacje/dom-balkony-francuskie/2.jpeg"
+    ]
+  },
+  {
+    "id": "klatka-fioletowa",
+    "category": "company",
+    "title": {
+      "pl": "Klatka schodowa – balustrady z poręczami",
+      "en": "Stairwell – railings with handrails",
+      "de": "Treppenhaus – Geländer mit Handläufen",
+      "fr": "Cage d’escalier – garde-corps avec mains courantes"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Balustrady ze stali nierdzewnej na biegach schodowych.",
+      "en": "Stainless steel railings along stair flights.",
+      "de": "Edelstahlgeländer an den Treppenläufen.",
+      "fr": "Garde-corps en acier inoxydable le long des volées."
+    },
+    "description": {
+      "pl": "Balustrady wraz z poręczami na wielu biegach klatki schodowej. Zaokrąglone narożniki i wypełnienie poziomymi prętami zapewniają bezpieczeństwo i wygodę chwytu.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "Railings with handrails along several stair flights. Rounded corners and horizontal-rod infill provide safety and a comfortable grip.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Geländer mit Handläufen über mehrere Treppenläufe. Abgerundete Ecken und waagerechte Stabfüllung sorgen für Sicherheit und griffigen Halt.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Garde-corps avec mains courantes sur plusieurs volées. Angles arrondis et remplissage à barres horizontales assurent sécurité et bonne prise en main.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/klatka-fioletowa/1.jpeg",
+      "images/realizacje/klatka-fioletowa/2.jpeg",
+      "images/realizacje/klatka-fioletowa/3.jpeg"
+    ]
+  },
+  {
+    "id": "klatka-pionowe-pregi",
+    "category": "company",
+    "title": {
+      "pl": "Budynek użytkowy – balustrady z pionowymi prętami",
+      "en": "Commercial building – vertical-bar railings",
+      "de": "Gewerbegebäude – Geländer mit senkrechten Stäben",
+      "fr": "Bâtiment – garde-corps à barreaux verticaux"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Balustrady schodowe z pionowym wypełnieniem i poręczą.",
+      "en": "Stair railings with vertical infill and handrail.",
+      "de": "Treppengeländer mit senkrechter Füllung und Handlauf.",
+      "fr": "Garde-corps d’escalier à remplissage vertical avec main courante."
+    },
+    "description": {
+      "pl": "Balustrady schodowe z pionowymi prętami i poręczą ze stali nierdzewnej. Pionowy układ jest bezpieczny i dobrze sprawdza się tam, gdzie z klatki korzysta wiele osób.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "Stair railings with vertical bars and a stainless steel handrail. The vertical layout is safe and works well where many people use the stairwell.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Treppengeländer mit senkrechten Stäben und Edelstahlhandlauf. Die senkrechte Anordnung ist sicher und bewährt sich dort, wo viele Menschen das Treppenhaus nutzen.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Garde-corps d’escalier à barreaux verticaux et main courante en inox. La disposition verticale est sûre et convient là où la cage est très fréquentée.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/klatka-pionowe-pregi/1.jpeg",
+      "images/realizacje/klatka-pionowe-pregi/2.jpeg",
+      "images/realizacje/klatka-pionowe-pregi/3.jpeg",
+      "images/realizacje/klatka-pionowe-pregi/4.jpeg"
+    ]
+  },
+  {
+    "id": "klatka-drewniana-poreczy",
+    "category": "private",
+    "title": {
+      "pl": "Schody z drewnianym stopniem – poręcz z drewnianą nakładką",
+      "en": "Timber stairs – handrail with wooden cap",
+      "de": "Holztreppe – Handlauf mit Holzauflage",
+      "fr": "Escalier en bois – main courante avec capuchon en bois"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Stal nierdzewna połączona z drewnem na schodach wewnętrznych.",
+      "en": "Stainless steel combined with wood on interior stairs.",
+      "de": "Edelstahl in Kombination mit Holz an Innentreppen.",
+      "fr": "Acier inoxydable associé au bois sur escalier intérieur."
+    },
+    "description": {
+      "pl": "Balustrada schodowa łącząca stal nierdzewną z drewnianą poręczą, dopasowaną do stopni schodów. Połączenie materiałów daje ciepły, elegancki efekt we wnętrzu.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "A stair railing combining stainless steel with a wooden handrail matched to the treads. The combination of materials gives a warm, elegant effect indoors.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Treppengeländer, das Edelstahl mit einem auf die Stufen abgestimmten Holzhandlauf verbindet. Die Materialkombination wirkt im Innenraum warm und elegant.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Garde-corps d’escalier alliant acier inoxydable et main courante en bois assortie aux marches. Ce mélange de matériaux donne un effet chaleureux et élégant à l’intérieur.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/klatka-drewniana-poreczy/1.jpeg",
+      "images/realizacje/klatka-drewniana-poreczy/2.jpeg",
+      "images/realizacje/klatka-drewniana-poreczy/3.jpeg",
+      "images/realizacje/klatka-drewniana-poreczy/4.jpeg",
+      "images/realizacje/klatka-drewniana-poreczy/5.jpeg"
+    ]
+  },
+  {
+    "id": "schody-kretne",
+    "category": "private",
+    "title": {
+      "pl": "Schody kręte – balustrada z poręczą",
+      "en": "Spiral stairs – railing with handrail",
+      "de": "Wendeltreppe – Geländer mit Handlauf",
+      "fr": "Escalier hélicoïdal – garde-corps avec main courante"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Wyginana balustrada na schodach krętych.",
+      "en": "Curved railing for a spiral staircase.",
+      "de": "Geschwungenes Geländer für eine Wendeltreppe.",
+      "fr": "Garde-corps cintré pour escalier hélicoïdal."
+    },
+    "description": {
+      "pl": "Balustrada wyginana po łuku schodów krętych, z drewnianą poręczą. Wymaga dokładnych pomiarów i precyzyjnego gięcia – efekt to płynna linia dopasowana do schodów.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "A railing bent along the curve of a spiral staircase, with a wooden handrail. It requires exact measurements and precise bending – the result is a flowing line matched to the stairs.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Geländer, das dem Bogen einer Wendeltreppe folgt, mit Holzhandlauf. Es erfordert genaues Aufmaß und präzises Biegen – das Ergebnis ist eine fließende, passgenaue Linie.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Garde-corps cintré suivant la courbe d’un escalier hélicoïdal, avec main courante en bois. Il exige des mesures exactes et un cintrage précis – le résultat est une ligne fluide adaptée à l’escalier.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/schody-kretne/1.jpeg",
+      "images/realizacje/schody-kretne/2.jpeg"
+    ]
+  },
+  {
+    "id": "klatka-niebieska",
+    "category": "company",
+    "title": {
+      "pl": "Budynek użyteczności – balustrady schodowe",
+      "en": "Public-use building – stair railings",
+      "de": "Nutzgebäude – Treppengeländer",
+      "fr": "Bâtiment – garde-corps d’escalier"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Balustrady schodowe ze stali nierdzewnej w jasnej klatce.",
+      "en": "Stainless steel stair railings in a bright stairwell.",
+      "de": "Edelstahl-Treppengeländer in einem hellen Treppenhaus.",
+      "fr": "Garde-corps d’escalier en inox dans une cage lumineuse."
+    },
+    "description": {
+      "pl": "Balustrady schodowe z poręczą w klatce schodowej o niebieskich ścianach. Stal nierdzewna dobrze kontrastuje z kolorem wnętrza i jest odporna na intensywne użytkowanie.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "Stair railings with handrails in a stairwell with blue walls. Stainless steel contrasts well with the interior colour and withstands heavy use.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Treppengeländer mit Handlauf in einem Treppenhaus mit blauen Wänden. Edelstahl bildet einen schönen Kontrast zur Wandfarbe und hält starker Nutzung stand.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Garde-corps avec main courante dans une cage d’escalier aux murs bleus. L’acier inoxydable contraste bien avec la couleur et résiste à un usage intensif.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/klatka-niebieska/1.jpeg",
+      "images/realizacje/klatka-niebieska/2.jpeg"
+    ]
+  },
+  {
+    "id": "klatka-okragla",
+    "category": "company",
+    "title": {
+      "pl": "Klatka schodowa na planie koła – balustrada ze stali nierdzewnej",
+      "en": "Circular stairwell – stainless steel railing",
+      "de": "Rundes Treppenhaus – Edelstahlgeländer",
+      "fr": "Cage d’escalier circulaire – garde-corps en inox"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Balustrada gięta po okręgu w klatce schodowej.",
+      "en": "A railing bent along a circular stairwell.",
+      "de": "Rund gebogenes Geländer in einem Treppenhaus.",
+      "fr": "Garde-corps cintré en cercle dans une cage d’escalier."
+    },
+    "description": {
+      "pl": "Nietypowa realizacja: balustrada wygięta po okręgu w okrągłej klatce schodowej. Wymagała precyzyjnych pomiarów i gięcia prętów oraz poręczy w jednym promieniu.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "An unusual project: a railing bent along a circle in a round stairwell. It required precise measurement and bending of rods and handrails to a single radius.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Ein besonderes Projekt: ein Geländer, das in einem runden Treppenhaus kreisförmig gebogen wurde. Es erforderte präzises Aufmaß und das Biegen von Stäben und Handläufen auf einen gemeinsamen Radius.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Une réalisation atypique : un garde-corps cintré en cercle dans une cage d’escalier ronde. Elle a exigé des mesures précises et le cintrage des barres et des mains courantes sur un même rayon.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/klatka-okragla/1.jpeg",
+      "images/realizacje/klatka-okragla/2.jpeg",
+      "images/realizacje/klatka-okragla/3.jpeg",
+      "images/realizacje/klatka-okragla/4.jpeg",
+      "images/realizacje/klatka-okragla/5.jpeg"
+    ]
+  },
+  {
+    "id": "rampa-podjazd",
+    "category": "public",
+    "title": {
+      "pl": "Podjazd dla osób niepełnosprawnych z poręczami",
+      "en": "Accessibility ramp with handrails",
+      "de": "Rampe für Menschen mit Behinderung mit Handläufen",
+      "fr": "Rampe d’accès pour personnes handicapées avec mains courantes"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Poręcze dwupoziomowe przy podjeździe.",
+      "en": "Double-height handrails along a ramp.",
+      "de": "Zweiholmige Handläufe an einer Rampe.",
+      "fr": "Mains courantes à double hauteur le long d’une rampe."
+    },
+    "description": {
+      "pl": "Poręcze ze stali nierdzewnej przy podjeździe dla osób niepełnosprawnych. Dwie wysokości chwytu ułatwiają korzystanie osobom dorosłym i dzieciom, a zakończenia są wygięte dla bezpieczeństwa.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "Stainless steel handrails along an accessibility ramp. Two grip heights make it easy for adults and children, and the ends are bent back for safety.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Edelstahl-Handläufe an einer Rampe für Menschen mit Behinderung. Zwei Griffhöhen erleichtern Erwachsenen und Kindern die Nutzung, die Enden sind zur Sicherheit abgebogen.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Mains courantes en acier inoxydable le long d’une rampe d’accès. Deux hauteurs de prise facilitent l’usage aux adultes et aux enfants, et les extrémités sont repliées par sécurité.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/rampa-podjazd/1.jpeg",
+      "images/realizacje/rampa-podjazd/2.jpeg"
+    ]
+  },
+  {
+    "id": "sklep-balustrady",
+    "category": "company",
+    "title": {
+      "pl": "Sklep spożywczy – balustrady przy wejściu i rampie",
+      "en": "Grocery store – entrance and ramp railings",
+      "de": "Lebensmittelgeschäft – Geländer an Eingang und Rampe",
+      "fr": "Supermarché – garde-corps d’entrée et de rampe"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Balustrady schodowe i poręcze podjazdu przy sklepie.",
+      "en": "Stair railings and ramp handrails at a store.",
+      "de": "Treppengeländer und Rampenhandläufe an einem Geschäft.",
+      "fr": "Garde-corps d’escalier et mains courantes de rampe devant un magasin."
+    },
+    "description": {
+      "pl": "Balustrady przy schodach wejściowych oraz długie poręcze podjazdu przy obiekcie handlowym. Rozwiązanie ułatwia dostęp klientom, w tym osobom z wózkami i niepełnosprawnym.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "Railings at the entrance stairs and long ramp handrails at a retail building. The solution eases access for customers, including those with prams and disabilities.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Geländer an der Eingangstreppe und lange Rampenhandläufe an einem Handelsgebäude. Die Lösung erleichtert Kunden den Zugang, auch mit Kinderwagen oder Behinderung.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Garde-corps à l’escalier d’entrée et longues mains courantes de rampe sur un bâtiment commercial. La solution facilite l’accès des clients, y compris avec poussette ou en situation de handicap.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/sklep-balustrady/1.jpeg",
+      "images/realizacje/sklep-balustrady/2.jpeg",
+      "images/realizacje/sklep-balustrady/3.jpeg"
+    ]
+  },
+  {
+    "id": "schody-stalowe-dom",
+    "category": "private",
+    "title": {
+      "pl": "Dom jednorodzinny – stalowe schody zewnętrzne",
+      "en": "Family house – exterior steel stairs",
+      "de": "Einfamilienhaus – Außentreppe aus Stahl",
+      "fr": "Maison individuelle – escalier extérieur en acier"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Schody zewnętrzne ze stali nierdzewnej z balustradą.",
+      "en": "Stainless steel exterior stairs with a railing.",
+      "de": "Edelstahl-Außentreppe mit Geländer.",
+      "fr": "Escalier extérieur en inox avec garde-corps."
+    },
+    "description": {
+      "pl": "Zewnętrzne schody ze stali nierdzewnej z balustradą i poręczą – lekka, trwała konstrukcja bez konieczności malowania i konserwacji.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "Exterior stainless steel stairs with a railing and handrail – a light, durable structure needing no painting or maintenance.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Außentreppe aus Edelstahl mit Geländer und Handlauf – eine leichte, langlebige Konstruktion ohne Anstrich und Wartung.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Escalier extérieur en acier inoxydable avec garde-corps et main courante – une structure légère et durable, sans peinture ni entretien.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/schody-stalowe-dom/1.jpeg",
+      "images/realizacje/schody-stalowe-dom/2.jpeg",
+      "images/realizacje/schody-stalowe-dom/3.jpeg"
+    ]
+  },
+  {
+    "id": "drabiny-dachowe",
+    "category": "company",
+    "title": {
+      "pl": "Drabiny dachowe ze stali nierdzewnej",
+      "en": "Stainless steel roof ladders",
+      "de": "Dachleitern aus Edelstahl",
+      "fr": "Échelles de toit en acier inoxydable"
+    },
+    "location": {
+      "pl": "woj. podlaskie",
+      "en": "Podlasie, Poland",
+      "de": "Woiwodschaft Podlachien, Polen",
+      "fr": "Podlachie, Pologne"
+    },
+    "summary": {
+      "pl": "Drabiny z koszem asekuracyjnym i wyłazy na dach.",
+      "en": "Ladders with safety cages and roof access.",
+      "de": "Leitern mit Rückenschutz und Dachzugang.",
+      "fr": "Échelles à crinoline et accès toiture."
+    },
+    "description": {
+      "pl": "Drabiny do wejścia na dach, część z koszem asekuracyjnym, wykonane ze stali nierdzewnej. Odporne na warunki atmosferyczne i bezpieczne w użytkowaniu przy pracach serwisowych.\n\nZakres prac: pomiar, projekt, wykonanie i montaż.",
+      "en": "Roof access ladders, some with safety cages, made of stainless steel. Weather-resistant and safe for service work.\n\nScope of work: measurement, design, fabrication and installation.",
+      "de": "Dachzugangsleitern aus Edelstahl, teilweise mit Rückenschutz. Witterungsbeständig und sicher bei Wartungsarbeiten.\n\nLeistungsumfang: Aufmaß, Planung, Fertigung und Montage.",
+      "fr": "Échelles d’accès toiture en acier inoxydable, certaines avec crinoline. Résistantes aux intempéries et sûres pour les travaux d’entretien.\n\nPrestations : relevé de mesures, conception, fabrication et pose."
+    },
+    "images": [
+      "images/realizacje/drabiny-dachowe/1.jpeg",
+      "images/realizacje/drabiny-dachowe/2.jpeg",
+      "images/realizacje/drabiny-dachowe/3.jpeg",
+      "images/realizacje/drabiny-dachowe/4.jpeg",
+      "images/realizacje/drabiny-dachowe/5.jpeg",
+      "images/realizacje/drabiny-dachowe/6.jpeg"
     ]
   }
 ]

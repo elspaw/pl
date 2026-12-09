@@ -64,7 +64,10 @@
     "lead": "Have questions or want a quote? Call or write to our specialists – we are happy to advise and prepare an offer.",
     "phone": "Phone",
     "email": "Email",
-    "address": "Company address"
+    "address": "Company address",
+    "country": "Poland",
+    "showPhone": "Show phone",
+    "showEmail": "Show email"
   },
   "footer": {
     "rights": "All rights reserved."

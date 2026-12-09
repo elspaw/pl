@@ -120,3 +120,20 @@
     font-style: normal;
   }
 }
+
+.reveal {
+  margin-top: 8px;
+  padding: 6px 14px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--color-accent);
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  cursor: pointer;
+
+  &:hover,
+  &:focus-visible {
+    background: color-mix(in srgb, currentColor 10%, transparent);
+  }
+}

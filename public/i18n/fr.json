@@ -64,7 +64,10 @@
     "lead": "Une question ou un projet à chiffrer ? Appelez ou écrivez à nos spécialistes – nous vous conseillons volontiers et préparons une offre.",
     "phone": "Téléphone",
     "email": "E-mail",
-    "address": "Siège de l’entreprise"
+    "address": "Siège de l’entreprise",
+    "country": "Pologne",
+    "showPhone": "Afficher le téléphone",
+    "showEmail": "Afficher l’e-mail"
   },
   "footer": {
     "rights": "Tous droits réservés."

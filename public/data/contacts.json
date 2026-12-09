@@ -1,28 +1,32 @@
 {
   "company": "ZHU ELSPAW",
-  "address": ["Krugło", "16-200 Dąbrowa Białostocka", "woj. podlaskie"],
+  "address": [
+    "Łozowo 10",
+    "16-200 Dąbrowa Białostocka",
+    "woj. podlaskie"
+  ],
   "people": [
     {
-      "name": "Jan Kowalski",
+      "name": "Jan Dudziński",
       "role": {
-        "pl": "Specjalista ds. ofert i realizacji",
-        "en": "Quotes and projects specialist",
-        "de": "Fachberater für Angebote und Projekte",
-        "fr": "Spécialiste devis et réalisations"
+        "pl": "Specjalista ds. montażu, pomiarów i spawania",
+        "en": "Assembly, measurement and welding specialist",
+        "de": "Fachkraft für Montage, Messtechnik und Schweißen",
+        "fr": "Spécialiste montage, métrologie et soudage"
       },
-      "phone": "+48 123 456 789",
-      "email": "jan.kowalski@elspaw.pl"
+      "phone": "Mjc2IDMzOSAxODcgODQr",
+      "email": "bHAucHdAd2Fwc2xl"
     },
     {
-      "name": "Tomasz Potocki",
+      "name": "Stanisław Andronik",
       "role": {
-        "pl": "Specjalista ds. montażu i pomiarów",
-        "en": "Installation and measurement specialist",
-        "de": "Fachberater für Montage und Aufmaß",
-        "fr": "Spécialiste pose et relevés de mesures"
+        "pl": "Specjalista ds. montażu, pomiarów i spawania",
+        "en": "Assembly, measurement and welding specialist",
+        "de": "Fachkraft für Montage, Messtechnik und Schweißen",
+        "fr": "Spécialiste montage, métrologie et soudage"
       },
-      "phone": "+48 123 456 780",
-      "email": "tomasz.potocki@elspaw.pl"
+      "phone": "MTYyIDE3MCAzOTYgODQr",
+      "email": "bHAucHdAd2Fwc2xl"
     }
   ]
 }

@@ -64,7 +64,10 @@
     "lead": "Masz pytania lub chcesz wycenić projekt? Zadzwoń albo napisz do naszych specjalistów – chętnie doradzimy i przygotujemy ofertę.",
     "phone": "Telefon",
     "email": "E-mail",
-    "address": "Siedziba firmy"
+    "address": "Siedziba firmy",
+    "country": "Polska",
+    "showPhone": "Pokaż telefon",
+    "showEmail": "Pokaż e-mail"
   },
   "footer": {
     "rights": "Wszelkie prawa zastrzeżone."

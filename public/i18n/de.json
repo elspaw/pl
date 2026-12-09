@@ -64,7 +64,10 @@
     "lead": "Haben Sie Fragen oder möchten Sie ein Angebot? Rufen Sie unsere Fachleute an oder schreiben Sie ihnen – wir beraten Sie gern und erstellen ein Angebot.",
     "phone": "Telefon",
     "email": "E-Mail",
-    "address": "Firmensitz"
+    "address": "Firmensitz",
+    "country": "Polen",
+    "showPhone": "Telefon anzeigen",
+    "showEmail": "E-Mail anzeigen"
   },
   "footer": {
     "rights": "Alle Rechte vorbehalten."

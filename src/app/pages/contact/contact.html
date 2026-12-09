@@ -8,7 +8,7 @@
 @if (contact(); as data) {
   <section class="container content">
     <div class="people">
-      @for (person of data.people; track person.email) {
+      @for (person of data.people; track person.name) {
         <article class="card">
           <div class="avatar"><app-icon name="user" /></div>
           <h2>{{ person.name }}</h2>
@@ -18,14 +18,26 @@
               <app-icon name="phone" />
               <div>
                 <span class="label">{{ 'contact.phone' | translate }}</span>
-                <a [href]="phoneHref(person.phone)">{{ person.phone }}</a>
+                @if (revealed().has(person.name + ':phone')) {
+                  <a [href]="phoneHref(decode(person.phone))">{{ decode(person.phone) }}</a>
+                } @else {
+                  <button type="button" class="reveal" (click)="reveal(person.name, 'phone')">
+                    {{ 'contact.showPhone' | translate }}
+                  </button>
+                }
               </div>
             </li>
             <li>
               <app-icon name="mail" />
               <div>
                 <span class="label">{{ 'contact.email' | translate }}</span>
-                <a [href]="'mailto:' + person.email">{{ person.email }}</a>
+                @if (revealed().has(person.name + ':email')) {
+                  <a [href]="'mailto:' + decode(person.email)">{{ decode(person.email) }}</a>
+                } @else {
+                  <button type="button" class="reveal" (click)="reveal(person.name, 'email')">
+                    {{ 'contact.showEmail' | translate }}
+                  </button>
+                }
               </div>
             </li>
           </ul>
@@ -42,6 +54,7 @@
           @for (line of data.address; track line) {
             <span>{{ line }}</span>
           }
+          <span>{{ 'contact.country' | translate }}</span>
         </address>
       </div>
     </div>
